@@ -1,5 +1,0 @@
-streamlit
-langchain
-langchain-groq
-pandas
-python-dotenv
