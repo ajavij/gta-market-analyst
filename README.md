@@ -1,10 +1,13 @@
 # GTA Market Analyst
 
-**Market Trend Analyst + Scenario Modeler**
+**GTA Market Analyst + Scenario Modeler**  —  [gta-market-analyst.streamlit.app](https://gta-market-analyst.streamlit.app/)
+
 
 A simple LangGraph agent focused on GTA/Toronto housing market analysis and "what-if" modeling.
 
 Data is compiled from publicly published TRREB Market Watch reports and Bank of Canada statistics.
+
+**Live Demo:** [gta-market-analyst.streamlit.app](https://gta-market-analyst.streamlit.app/)
 
 ## Features
 
@@ -41,6 +44,7 @@ Data is compiled from publicly published TRREB Market Watch reports and Bank of 
    ```bash
    python agent.py
    ```
+
 
 ## Demo
 

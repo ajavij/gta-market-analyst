@@ -4,6 +4,10 @@ from dotenv import load_dotenv
 from langchain_groq import ChatGroq
 from langchain.agents import create_agent
 from langchain_core.tools import tool
+import os
+
+if "GROQ_API_KEY" in st.secrets:
+    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
 
 load_dotenv()
 df = pd.read_csv("data/gta_monthly.csv")
